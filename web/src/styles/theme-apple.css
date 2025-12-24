@@ -1,0 +1,11 @@
+:root[data-theme='apple'] {
+  --bg-primary: #f5f6f8;
+  --bg-secondary: #ffffff;
+  --text-primary: #1b1b1f;
+  --text-secondary: #4a4a55;
+  --accent: #276ef1;
+  --accent-soft: #e3edff;
+  --border: #e5e7eb;
+  --success: #2f9e44;
+  --warning: #f59f00;
+}

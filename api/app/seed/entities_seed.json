@@ -1,0 +1,66 @@
+[
+  {
+    "entity_id": "co-001",
+    "name": "Anka Teknoloji A.Ş.",
+    "entity_type": "company",
+    "city": "İstanbul",
+    "country": "TR",
+    "email_domain": "anka.com"
+  },
+  {
+    "entity_id": "co-002",
+    "name": "Anka Teknoloji Ltd. Şti.",
+    "entity_type": "company",
+    "city": "Istanbul",
+    "country": "TR",
+    "email_domain": "anka.com"
+  },
+  {
+    "entity_id": "co-003",
+    "name": "Orion Lojistik",
+    "entity_type": "company",
+    "city": "Ankara",
+    "country": "TR",
+    "email_domain": "orionlog.com"
+  },
+  {
+    "entity_id": "person-001",
+    "name": "Deniz Kaya",
+    "entity_type": "person",
+    "city": "İzmir",
+    "country": "TR",
+    "email_domain": "denizkaya.com"
+  },
+  {
+    "entity_id": "person-002",
+    "name": "Denis Kaya",
+    "entity_type": "person",
+    "city": "Izmir",
+    "country": "TR",
+    "email_domain": "denizkaya.com"
+  },
+  {
+    "entity_id": "product-001",
+    "name": "QCI Pulse",
+    "entity_type": "product",
+    "city": null,
+    "country": "US",
+    "email_domain": null
+  },
+  {
+    "entity_id": "product-002",
+    "name": "QCI Pulse Pro",
+    "entity_type": "product",
+    "city": null,
+    "country": "US",
+    "email_domain": null
+  },
+  {
+    "entity_id": "co-004",
+    "name": "Zeta Enerji",
+    "entity_type": "company",
+    "city": "Bursa",
+    "country": "TR",
+    "email_domain": "zetaenerji.com"
+  }
+]
